@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог щенков</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-flex">
+            <div class="logo">🐾 Верный Друг</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="catalog.html">Щенки</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle">🌙 Тема</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Наши щенки</h1>
+        
+        <div class="filter-box">
+            <input type="text" id="search-input" placeholder="Поиск по породе (например: Корги)...">
+        </div>
+
+        <div class="products-grid" id="dogs-container">
+            <!-- Карточка 1 -->
+            <article class="product-card dog-card">
+                <img src="C:\Users\vikto\OneDrive\Рабочий стол\Учеба\WEB\Верный друг\Korgi.jpg" alt="Щенок корги">
+                <h3>Корги - Арчи</h3>
+                <p>Возраст: 1 год</p>
+                <p class="price">40 000 ₽</p>
+                <button class="btn buy-btn" data-name="Корги Арчи">Забронировать</button>
+            </article>
+            
+            <!-- Карточка 2 -->
+            <article class="product-card dog-card">
+                <img src="C:\Users\vikto\OneDrive\Рабочий стол\Учеба\WEB\Верный друг\Husky.jpg" alt="Щенок хаски">
+                <h3>Хаски - Луна</h3>
+                <p>Возраст: 3 месяца</p>
+                <p class="price">35 000 ₽</p>
+                <button class="btn buy-btn" data-name="Хаски Луна">Забронировать</button>
+            </article>
+
+            <!-- Карточка 3 -->
+            <article class="product-card dog-card">
+                <img src="C:\Users\vikto\OneDrive\Рабочий стол\Учеба\WEB\Верный друг\Reks.jpg" alt="Щенок овчарки">
+                <h3>Немецкая овчарка - Рекс</h3>
+                <p>Возраст: 2.5 месяца</p>
+                <p class="price">40 000 ₽</p>
+                <button class="btn buy-btn" data-name="Овчарка Рекс">Забронировать</button>
+            </article>
+        </div>
+    </main>
+
+    <!-- Модальное окно -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Бронирование</h2>
+            <p>Вы хотите забронировать: <span id="modal-dog-name"></span></p>
+            <p>Оставьте заявку в разделе Контакты!</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Питомник "Верный Друг"</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-flex">
+            <div class="logo">🐾 Верный Друг</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="catalog.html">Щенки</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle">🌙 Тема</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Свяжитесь с нами</h1>
+        
+        <div class="contact-info">
+            <p>Адрес: г. Санкт-Петербург, ул. Лесная, д. 5</p>
+            <a href="tel:+79991234567">📞 +7 (999) 123-45-67</a>
+            <a href="mailto:info@vernydrug.ru">✉ info@vernydrug.ru</a>
+        </div>
+
+        <form id="contact-form" novalidate>
+            <fieldset>
+                <legend>Личные данные</legend>
+                <div class="form-group">
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" name="name" required placeholder="Иван Иванов">
+                    <span class="error-msg" id="name-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                    <span class="error-msg" id="email-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+7...">
+                    <span class="error-msg" id="phone-error"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Параметры заказа</legend>
+                <div class="form-group">
+                    <label for="breed-select">Интересующая порода:</label>
+                    <select id="breed-select" name="breed">
+                        <option value="corgi">Корги</option>
+                        <option value="husky">Хаски</option>
+                        <option value="shepherd">Овчарка</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Пол щенка:</label>
+                    <label><input type="radio" name="gender" value="male"> Мальчик</label>
+                    <label><input type="radio" name="gender" value="female"> Девочка</label>
+                </div>
+                <div class="form-group">
+                    <label for="date">Желаемая дата получения:</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div class="form-group">
+                    <label for="budget">Бюджет на старт (₽):</label>
+                    <input type="range" id="budget" name="budget" min="10000" max="100000" step="5000">
+                    <output id="budget-output">50000</output>
+                </div>
+                <div class="form-group">
+                    <label for="color">Предпочтительный цвет ошейника:</label>
+                    <input type="color" id="color" name="color" value="#ff0000">
+                </div>
+                <div class="form-group">
+                    <label for="file">Прикрепить документ (если есть):</label>
+                    <input type="file" id="file" name="file" accept=".pdf,.doc">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Сообщение</legend>
+                <div class="form-group">
+                    <label for="message">Ваш вопрос:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Напишите ваш вопрос..."></textarea>
+                    <span class="error-msg" id="message-error"></span>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="agree" required> Я согласен на обработку персональных данных
+                    </label>
+                    <span class="error-msg" id="agree-error"></span>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn">Отправить заявку</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Питомник "Верный Друг"</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

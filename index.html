@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Питомник "Верный Друг" - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-flex">
+            <div class="logo">🐾 Верный Друг</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="catalog.html">Щенки</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle">🌙 Тема</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Найдите своего лучшего друга</h1>
+                <p>Профессиональный питомник породистых собак с документами РКФ.</p>
+                <a href="catalog.html" class="btn">Выбрать щенка</a>
+            </div>
+        </section>
+
+        <section class="calculator-section container">
+            <h2>Калькулятор содержания</h2>
+            <div class="calc-box">
+                <label>Размер собаки:
+                    <select id="dog-size">
+                        <option value="small">Мелкая (до 10 кг)</option>
+                        <option value="medium">Средняя (10-25 кг)</option>
+                        <option value="large">Крупная (25+ кг)</option>
+                    </select>
+                </label>
+                <label>Тип питания:
+                    <select id="food-type">
+                        <option value="dry">Сухой корм</option>
+                        <option value="natural">Натуральное питание</option>
+                    </select>
+                </label>
+                <button id="calc-btn" class="btn">Рассчитать стоимость в месяц</button>
+                <p id="calc-result">Стоимость: 0 ₽</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Питомник "Верный Друг". Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

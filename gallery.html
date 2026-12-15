@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-flex">
+            <div class="logo">🐾 Верный Друг</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="catalog.html">Щенки</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle">🌙 Тема</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Наши выпускники</h1>
+        
+        <div class="slider-container">
+            <div class="slider-track" id="slider-track">
+                <img src="https://placedog.net/600/400?id=10" alt="Собака 1">
+                <img src="https://placedog.net/600/400?id=11" alt="Собака 2">
+                <img src="https://placedog.net/600/400?id=12" alt="Собака 3">
+            </div>
+            <button class="slider-btn prev" id="prev-btn">&#10094;</button>
+            <button class="slider-btn next" id="next-btn">&#10095;</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Питомник "Верный Друг"</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
